@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616569693462",
+    "project_id": "global-intelligence-d4e7b",
+    "storage_bucket": "global-intelligence-d4e7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616569693462:android:a99828c88e16206a42dc37",
+        "android_client_info": {
+          "package_name": "org.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXsqE3X6mA0iuTzhuxQZDv4CrWobRE6FA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
